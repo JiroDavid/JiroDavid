@@ -21,8 +21,8 @@ Currently open to Software Engineer roles across full-stack, frontend, and backe
 - **[ShimaTTS](https://github.com/JiroDavid/ShimaTTS)** Lets streamers trigger AI voice-cloned TTS alerts on Twitch channel-point redemptions, running fully offline with OBS integration.
   `Python` `F5-TTS` `OBS`
 
-- **[Video Storyboarder](https://github.com/JiroDavid/video-storyboarder)** Feed it a video intro and get back an AI storyboard, teleprompter script, and sketch-style frames.
-  `Whisper` `LLaVA` `ComfyUI` `Gradio`
+- **[ShimaClips](https://github.com/JiroDavid/shimaclips)** Ask for any Twitch moment in plain English and get the clip back. Crawls over a million clips, transcribes them locally, and answers with hybrid search, read-only tools and guardrails against off-topic and injected prompts. Includes a calendar heatmap for browsing a streamer's year.
+  `Next.js` `FastAPI` `SQLite` `Whisper` `Ollama`
 
 - **[ShimaDo](https://github.com/JiroDavid/shimaDo)** A Windows desktop to-do app built from floating always-on-top panels: checklist, recurring schedule with reminders, gym split, progress charts, and a habit tracker. Resizable and multi-monitor aware, with a downloadable installer.
   `Electron` `React` `TypeScript` `Tailwind` `Vite`
